@@ -1,0 +1,15 @@
+# Core notebook and data-processing dependencies
+jupyterlab
+ipykernel
+ipywidgets
+numpy
+pandas
+openpyxl
+requests
+PyMuPDF
+
+# Retrieval and optional OpenAI response layer
+faiss-cpu
+langchain
+langchain-community
+langchain-openai

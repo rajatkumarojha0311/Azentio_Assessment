@@ -1,0 +1,45 @@
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated runtime state
+audit.log
+feedback_store.json
+data/*.xlsx
+data/*.xls
+data/*.pdf
+data/manifest.json
+understanding/*
+!understanding/README.md
+!understanding/.gitkeep
+
+# Generated files and temporary downloads
+*.tmp
+*.bak
+*.swp
+*.log
+*.pickle
+*.pkl
+*.bin
+*.faiss
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
